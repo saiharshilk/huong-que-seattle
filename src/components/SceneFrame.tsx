@@ -118,7 +118,8 @@ export function SceneFrame<P extends SceneCommonProps>({
   const srcSet = `${BASE}posters/${poster}-800.webp 800w, ${BASE}posters/${poster}-1600.webp 1600w`
   const allProps = {
     ...(sceneProps as object),
-    active: visible && typeof document !== 'undefined' && !document.hidden,
+    // render the first frames even offscreen (compiles shaders early), then pause when not visible
+    active: (visible || !ready) && typeof document !== 'undefined' && !document.hidden,
     frozen: reduced || idle,
     lite,
     onReady: () => setReady(true),
