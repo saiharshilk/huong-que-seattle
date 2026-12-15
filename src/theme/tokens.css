@@ -1,0 +1,62 @@
+/* ─────────────────────────────────────────────────────────────
+   HƯƠNG QUÊ design tokens — see /DESIGN.md
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* Core palette */
+  --rice: #f7f3ea; /* rice-paper cream background */
+  --ink: #1f2422; /* soft near-black text */
+  --mint-wall: #9fd3c1; /* painted mint wall — BACKGROUND ONLY, never text */
+  --jade-deep: #2f6f5e; /* headers, primary buttons */
+  --porcelain-blue: #2b5ba8; /* bowl-rim cobalt */
+  --chili-oil: #c2412d; /* sa tế red — accents only */
+  --lime-herb: #8dbf4f; /* herb green — sparing, never text */
+  --rain-grey: #6e7f86; /* Seattle rain / glass — not for body text */
+
+  /* Derived */
+  --ink-soft: #45504d; /* muted text, 7.6:1 on rice */
+  --paper: #fffdf7; /* ticket paper */
+  --terracotta: #b9643f;
+  --mustard: #d9a441;
+  --steel: #c9cfd1;
+  --steel-dark: #8d979a;
+  --notice: #f4d35e; /* warm yellow notice banner */
+  --mint-deep: #7fbfa9; /* mint shadow for the wall */
+  --chalk: #1d3b33; /* marker ink on the mint wall */
+
+  /* Lights (3D) */
+  --light-warm: #ffd7a8;
+  --light-cool: #9db4c0;
+
+  /* Type */
+  --font-display: 'Playfair Display', 'Be Vietnam Pro', Georgia, serif;
+  --font-sign: 'Lobster', 'Playfair Display', Georgia, serif;
+  --font-hand: 'Patrick Hand', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --step-display: clamp(3.25rem, 11vw, 8rem);
+  --step-h1: clamp(2.25rem, 6vw, 3.75rem);
+  --step-h2: clamp(1.5rem, 3.4vw, 2.25rem);
+  --step-sub: 1.125rem;
+  --step-body: 1.0625rem;
+  --step-small: 0.875rem;
+
+  --lh-display: 1.15;
+  --lh-heading: 1.3;
+  --lh-body: 1.65;
+
+  /* Shape */
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --rim: 1.5px solid var(--porcelain-blue);
+  --shadow-card: 0 1px 0 rgba(31, 36, 34, 0.04), 0 10px 30px -12px rgba(31, 36, 34, 0.25);
+  --shadow-lift: 0 2px 0 rgba(31, 36, 34, 0.04), 0 22px 40px -18px rgba(31, 36, 34, 0.35);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur-ui: 420ms;
+
+  /* Layout */
+  --content-max: 72rem;
+  --action-bar-h: 4.5rem;
+}
