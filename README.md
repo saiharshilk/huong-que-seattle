@@ -14,7 +14,18 @@ real-time 3D bowl of hủ tiếu Nam Vang in front of a rain-streaked, fogged wi
 
 ## Lighthouse (mobile, live URL)
 
-LIGHTHOUSE_TABLE
+Measured 15 Dec 2026 with Lighthouse 13.8 (mobile emulation, simulated throttling), 3 runs on the
+live URL:
+
+| | Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|---|
+| Live URL (runs 1 / 2 / 3) | 100 / 100 / 97 | 100 | 100 | 66 † |
+| SEO audit build, noindex off (`SEO_AUDIT=1`, local) | 93 | 100 | 100 | **100** |
+
+† The only failing SEO audit on the live site is *"Page is blocked from indexing"* — the intentional
+`noindex` while the site is a concept (`isApprovedByOwner: false`). With the flag off, SEO scores 100.
+
+Live mobile metrics (median run): FCP 0.9 s · LCP 1.2 s · TBT 0 ms · CLS 0.001.
 
 ## Quick start
 
